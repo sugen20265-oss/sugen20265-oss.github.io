@@ -141,6 +141,10 @@ section.block{padding:72px 0;border-top:1px solid var(--line)}
 .typing{display:flex;gap:4px;margin-top:14px;padding:10px 14px;background:var(--soft);border-radius:18px 18px 18px 4px;width:fit-content}
 .typing i{width:7px;height:7px;border-radius:50%;background:var(--ink-3);animation:dot 1.2s infinite}
 .typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+.reply{display:flex;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-weight:600;font-size:15px}
+.reply img,.reply b{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none}
+.reply b{background:var(--accent);color:#fff;display:grid;place-items:center;font:700 14px/1 var(--display)}
+.reply small{display:block;font-weight:400;color:var(--ink-3);font-size:12px}
 @keyframes dot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
 
 footer{padding:26px 0 40px;color:var(--ink-3);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
@@ -203,10 +207,10 @@ footer{padding:26px 0 40px;color:var(--ink-3);font-size:14px;display:flex;flex-w
       <div class="cta" data-cta></div>
     </div>
     <div class="chat" aria-hidden="true">
-      <div class="who"><span id="chatAva"></span><div><span id="chatName"></span><small>в сети</small></div></div>
+      <div class="who"><b>Вы</b><div><span>Ваше сообщение</span><small>уже набрано</small></div></div>
       <div class="bubble" id="bubble"></div>
       <div class="bubble-time">сейчас</div>
-      <div class="typing"><i></i><i></i><i></i></div>
+      <div class="reply"><span id="chatAva"></span><div><span id="chatName"></span><small>ответит в течение дня</small></div></div>
     </div>
   </section>
 </main>
