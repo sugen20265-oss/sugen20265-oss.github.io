@@ -207,7 +207,7 @@ footer{padding:26px 0 40px;color:var(--ink-3);font-size:14px;display:flex;flex-w
 <footer class="wrap"><span id="foot"></span><span><a href="politika.html">Политика обработки персональных данных</a></span><span>Сайт собран с Claude Code</span></footer>
 <dialog id="policyDialog" class="policy-dialog">
   <div class="policy-dialog__bar"><b>Политика обработки персональных данных</b><button type="button" id="policyClose" aria-label="Закрыть">×</button></div>
-  <iframe src="politika.html" title="Политика обработки персональных данных"></iframe>
+  <iframe id="policyFrame" src="politika.html" title="Политика обработки персональных данных"></iframe>
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 
@@ -319,6 +319,8 @@ footer{padding:26px 0 40px;color:var(--ink-3);font-size:14px;display:flex;flex-w
     po.addEventListener('click', (e) => { e.preventDefault(); pd.showModal(); });
     $('policyClose').addEventListener('click', () => pd.close());
     pd.addEventListener('click', (e) => { if (e.target === pd) pd.close(); });
+    const pf = $('policyFrame');
+    if (pf) pf.addEventListener('load', () => { try { const back = pf.contentDocument && pf.contentDocument.querySelector('.back'); if (back) back.style.display = 'none'; } catch (_) {} });
   }
 })();
 </script>
