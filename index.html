@@ -195,7 +195,6 @@ footer{padding:26px 0 40px;color:var(--ink-3);font-size:14px;display:flex;flex-w
 
   <section class="final reveal" id="write">
     <div>
-      <div class="eyebrow" style="color:rgba(255,255,255,.6)">Написать</div>
       <h2 id="finalTitle">Покажу демо вашего сайта.</h2>
       <p>Нажмите на мессенджер - сообщение уже набрано, останется отправить. Отвечаю в течение дня.</p>
       <div class="final-go"><span class="lbl">Переход на</span><div class="cta" data-cta></div></div>
@@ -298,7 +297,7 @@ footer{padding:26px 0 40px;color:var(--ink-3);font-size:14px;display:flex;flex-w
   $('price').innerHTML = (D.services || []).map((s) => `<li><h3>${esc(s.title)}</h3><p>${esc(s.desc || '')}</p><span class="sum">${esc(s.price || 'по запросу')}</span></li>`).join('');
   $('steps').innerHTML = (D.steps || [
     ['Демо до оплаты', 'Собираю демо вашего сайта по карточке на Картах или вашему описанию.'],
-    ['Правки словами', 'Говорите, что поменять, – меняю в тот же день.'],
+    ['Правки', 'Опишите, что поменять - поправим.'],
     ['Ваш адрес', 'Переношу сайт на ваш домен или в вашу Тильду.'],
     ['Готово', 'Сайт работает и приводит заявки. Остаюсь на связи.']
   ]).map(([t, p]) => `<li><h3>${esc(t)}</h3><p>${esc(p)}</p></li>`).join('');
